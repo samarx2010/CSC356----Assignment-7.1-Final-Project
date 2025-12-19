@@ -1,0 +1,53 @@
+body{
+       background-image: url('Background Image.jpg'); /* relative path to the local image on my computer */
+        background-size: cover; /* covers the entire page */
+        background-repeat: no-repeat;
+        background-attachment: fixed; /* fixed the position of the background */ 
+        color: #000000;
+        font-family: "Patrick Hand", "Segoe Script", "Comic Sans MS", cursive;
+        font-weight: 400; /* Patrick Hand is available as a single regular weight */
+        font-size: 1.8rem;
+        line-height: 1.1;
+        letter-spacing: 0.2px;
+}
+
+header{
+margin: 20px;
+
+
+}
+
+.banner-img {          /* banner logo centering block */
+        display: block; 
+        width: 100%; 
+        height: auto; 
+        object-fit: cover; 
+
+}
+
+.centered-img {    /* image underneath logo centering block */
+        display: block; 
+        margin: 12px auto 0; 
+        max-width: 320px; width: 90%; 
+        height: auto; 
+
+}
+
+main{
+margin: 30px;
+
+}
+
+nav a{                               /* navigation bar at the top of the page */
+color: rgb(0, 0, 0);
+padding: 10px;
+text-decoration: none;
+margin: 10px;
+
+}
+
+.error{
+color: rgb(255, 0, 0);  /* error message color of DivMessage error message on application */
+
+}
+
